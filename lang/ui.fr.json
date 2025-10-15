@@ -1,0 +1,1715 @@
+{
+  "aarhus-university-alt": {
+    "defaultMessage": "Université d'Aarhus",
+    "description": "Alt text for Aarhus University logo in about dialog"
+  },
+  "about": {
+    "defaultMessage": " À propos",
+    "description": "Menu item link to view information about app"
+  },
+  "about-dialog-alt": {
+    "defaultMessage": "carte Calliope mini montrant un cœur sur l'écran LED",
+    "description": "Alt text for image in about dialog"
+  },
+  "about-dialog-title": {
+    "defaultMessage": "Développé en partenariat avec <link>Center for Computational Thinking and Design, Université d'Aarhus</link>",
+    "description": "Title of about dialog"
+  },
+  "accelerometer-image-alt": {
+    "defaultMessage": "Calliope mini montrant l’axe X passant devant, l’axe Y descendant de haut en bas et l’axe Z allant de l’arrière vers l’avant",
+    "description": "Alt text for image showing the board-relative directions of the X/Y/Z dimensions of the Calliope mini accelerometer"
+  },
+  "accessibility": {
+    "defaultMessage": "Accessibilité",
+    "description": "Menu item for link to accessibility site"
+  },
+  "action-label": {
+    "defaultMessage": "Action",
+    "description": "Label for a movement-related action, e.g. clapping"
+  },
+  "action-label-tooltip-aria": {
+    "defaultMessage": "Info-bulle d'action",
+    "description": "Aria label for action tooltip icon"
+  },
+  "action-length-error": {
+    "defaultMessage": "Les noms d'actions ne peuvent pas être plus longs que {maxLen} caractères.",
+    "description": "Error message shown when an action name is too long"
+  },
+  "action-name-placeholder": {
+    "defaultMessage": "Nom de l'action",
+    "description": "Placeholder text for user supplied name of a movement-related action, e.g. clapping"
+  },
+  "action-region": {
+    "defaultMessage": "Action \"{action}\"",
+    "description": "Region label for action row"
+  },
+  "action-tooltip": {
+    "defaultMessage": "Le type de mouvement que vous voulez que {appNameFull} reconnaisse, par exemple « saluer » ou « applaudir ».",
+    "description": "Tooltip explaining action"
+  },
+  "actions-label": {
+    "defaultMessage": "Actions",
+    "description": "Label for Actions"
+  },
+  "add-action-action": {
+    "defaultMessage": "Ajouter une action",
+    "description": "Button to add an action (movement related, e.g. clapping)"
+  },
+  "ai-activity-timer-resource-title": {
+    "defaultMessage": "Minuteur d'activité IA",
+    "description": "Home page resource card title"
+  },
+  "ai-storytelling-friend-resource-title": {
+    "defaultMessage": "L'IA, l'amie de la narration",
+    "description": "Home page resource card title"
+  },
+  "back-action": {
+    "defaultMessage": "Précédent",
+    "description": "Back button text"
+  },
+  "back-to-data-samples-action": {
+    "defaultMessage": "Modifier les échantillons de données",
+    "description": "Back button text"
+  },
+  "bluetooth-unsupported-advice": {
+    "defaultMessage": "Nous recommandons Google Chrome ou  Edge pour que vous puissiez vous connecter directement à votre Calliope mini.",
+    "description": "Note on supported browsers"
+  },
+  "bluetooth-unsupported-explain": {
+    "defaultMessage": "Malheureusement, WebUSB et Web Bluetooth ne sont pas pris en charge par ce navigateur. Cela signifie que vous ne pouvez pas vous connecter à un Calliope mini pour enregistrer les échantillons de données nécessaires à l'entraînement d'un modèle d'apprentissage automatique.",
+    "description": "Note on supported browsers"
+  },
+  "bluetooth-unsupported-header": {
+    "defaultMessage": "Ce navigateur n'est pas pris en charge.",
+    "description": "Heading for browser support dialog"
+  },
+  "cancel-action": {
+    "defaultMessage": "Annuler",
+    "description": "Cancel button text"
+  },
+  "cancel-recording-action": {
+    "defaultMessage": "Annuler l'enregistrement",
+    "description": "Button label to cancel a movement data recording"
+  },
+  "certainty-label": {
+    "defaultMessage": "Certitude",
+    "description": "Heading for certainty column"
+  },
+  "certainty-label-tooltip-aria": {
+    "defaultMessage": "Info-bulle de certitude",
+    "description": "Aria label for code certainty icon"
+  },
+  "certainty-percentage-label": {
+    "defaultMessage": "certitude pour {action} : {currentConfidence} pour cent",
+    "description": "Label for certainty of an action"
+  },
+  "certainty-tooltip": {
+    "defaultMessage": "Le niveau de confiance du modèle quant à la réalisation de chaque action.",
+    "description": "Tooltip for certainty column"
+  },
+  "click-to-reload-page-action": {
+    "defaultMessage": "Cliquez pour recharger la page",
+    "description": "Reload page button text"
+  },
+  "close-action": {
+    "defaultMessage": "Fermer",
+    "description": "Close button text or label"
+  },
+  "code-download-error": {
+    "defaultMessage": "Erreur lors du téléchargement du code du projet",
+    "description": "Title for error message relating to project loading"
+  },
+  "code-label": {
+    "defaultMessage": "Codez",
+    "description": "Code column heading"
+  },
+  "code-label-tooltip-aria": {
+    "defaultMessage": "Info-bulle de codage",
+    "description": "Aria label for code tooltip icon"
+  },
+  "code-tooltip": {
+    "defaultMessage": "Ce sont les blocs MakeCode pour chaque action détectée lorsque vous transférez votre modèle ML et votre code sur un Calliope mini",
+    "description": "Code column heading tooltip"
+  },
+  "confirm-action": {
+    "defaultMessage": "Confirmer",
+    "description": "Confirm button text"
+  },
+  "confirm-save-action": {
+    "defaultMessage": "Confirmer et enregistrer",
+    "description": "Confirm and save action label"
+  },
+  "connect-action": {
+    "defaultMessage": "Se connecter",
+    "description": "Connect action to connect to data collection Calliope mini via Bluetooth or Calliope mini radio"
+  },
+  "connect-action-aria": {
+    "defaultMessage": "Se connecter au Calliope mini",
+    "description": "Connect action to connect to data collection Calliope mini via Bluetooth or Calliope mini radio"
+  },
+  "connect-battery-heading": {
+    "defaultMessage": "Déconnectez l'USB et connectez le coupleur de piles",
+    "description": "Battery connection dialog "
+  },
+  "connect-battery-holder": {
+    "defaultMessage": "Support de piles",
+    "description": "Label for battery holder icon"
+  },
+  "connect-battery-link": {
+    "defaultMessage": "Vous pouvez attacher le Calliope mini à votre poignet ou à un objet",
+    "description": "Battery connection dialog"
+  },
+  "connect-battery-subtitle": {
+    "defaultMessage": "Déconnectez le Calliope mini de l'ordinateur et connectez le coupleur de piles.",
+    "description": "Battery connection dialog"
+  },
+  "connect-bluetooth-cancelled-connection": {
+    "defaultMessage": "Vous n'avez pas choisi de Calliope mini. Voulez-vous réessayer ?",
+    "description": "Error when the user cancelled the Web Bluetooth permission/device selection dialog"
+  },
+  "connect-bluetooth-heading": {
+    "defaultMessage": "Se connecter via Web Bluetooth",
+    "description": "Connection dialogs"
+  },
+  "connect-bluetooth-invalid-pattern": {
+    "defaultMessage": "Le motif que vous avez dessiné n'est pas valide.",
+    "description": "Error when the bluetooth pattern is incomplete "
+  },
+  "connect-bluetooth-start-heading": {
+    "defaultMessage": "Ce dont vous avez besoin pour vous connecter via Web Bluetooth",
+    "description": "Connection dialog heading"
+  },
+  "connect-bluetooth-start-requirements1": {
+    "defaultMessage": "1 Calliope mini",
+    "description": "Label for icon of single Calliope mini"
+  },
+  "connect-bluetooth-start-requirements2-subtitle": {
+    "defaultMessage": "avec Internet, un port USB et Web Bluetooth",
+    "description": "Under heading 'Computer' this lists the features the computer needs"
+  },
+  "connect-bluetooth-start-switch-radio": {
+    "defaultMessage": "Se connecter via la radio Calliope mini à la place",
+    "description": "Link to alternative connection method"
+  },
+  "connect-cable-alt": {
+    "defaultMessage": "animation montrant un câble USB connecté en haut d'un Calliope mini",
+    "description": "Alt text"
+  },
+  "connect-cable-download-project-subtitle": {
+    "defaultMessage": "Connectez un Calliope mini à cet ordinateur à l'aide d'un câble USB pour y télécharger votre programme MakeCode d'apprentissage automatique.",
+    "description": "Download project dialog"
+  },
+  "connect-cable-heading": {
+    "defaultMessage": "Connecter le câble USB au Calliope mini",
+    "description": "Connect cable dialog heading"
+  },
+  "connect-cable-skip": {
+    "defaultMessage": "Ignorer : le programme est déjà téléchargé ?",
+    "description": "Link to skip"
+  },
+  "connect-cable-subtitle": {
+    "defaultMessage": "Connectez le Calliope mini à cet ordinateur à l'aide d'un câble USB afin que le programme de collecte de données puisse y être téléchargé.",
+    "description": "Project download instructions"
+  },
+  "connect-computer": {
+    "defaultMessage": "Ordinateur",
+    "description": "Label for computer icon in connection dialog"
+  },
+  "connect-data-collection-heading": {
+    "defaultMessage": "Connecter le câble USB au Calliope mini 1",
+    "description": "Connection dialog heading"
+  },
+  "connect-data-collection-subtitle": {
+    "defaultMessage": "Connectez le premier Calliope mini à cet ordinateur à l'aide d'un câble USB afin que le programme de collecte de données puisse y être téléchargé. C'est ce Calliope mini que vous utiliserez pour collecter les échantillons de données.",
+    "description": "Connection dialog subtitle"
+  },
+  "connect-failed-bluetooth-heading": {
+    "defaultMessage": "Impossible de se connecter au Calliope mini",
+    "description": "Bluetooth connection error message"
+  },
+  "connect-failed-bluetooth1": {
+    "defaultMessage": "La connexion au Calliope mini de collecte de données n'a pas pu être établie.",
+    "description": "Bluetooth connection error message"
+  },
+  "connect-failed-bridge-heading": {
+    "defaultMessage": "Impossible de se connecter au Calliope mini de liaison radio",
+    "description": "Calliope mini radio connection error message"
+  },
+  "connect-failed-bridge1": {
+    "defaultMessage": "La connexion avec le Calliope mini connecté à votre ordinateur n'a pas pu être établie.",
+    "description": "Calliope mini radio connection error message"
+  },
+  "connect-failed-remote-heading": {
+    "defaultMessage": "Impossible de se connecter au Calliope mini de collecte de données",
+    "description": "Calliope mini radio connection error message"
+  },
+  "connect-failed-remote1": {
+    "defaultMessage": "La connexion au Calliope mini de collecte de données n'a pas pu être établie.",
+    "description": "Calliope mini radio connection error message"
+  },
+  "connect-help-alt": {
+    "defaultMessage": "Boîte de dialogue de connexion WebUSB avec une entrée pour le  Calliope mini étiquetée avec le numéro 1 et le bouton Connexion étiqueté avec le numéro 2",
+    "description": "Alt text for image in connect help dialog"
+  },
+  "connect-micro-usb-cable": {
+    "defaultMessage": "Câble Micro USB",
+    "description": "Label for cable icon in list of requirements"
+  },
+  "connect-or-import": {
+    "defaultMessage": "<link1>Connecter un Calliope mini de collecte de données</link1> ou <link2>importer des échantillons de données</link2>",
+    "description": "Empty data samples page text"
+  },
+  "connect-pattern-heading": {
+    "defaultMessage": "Copier le motif",
+    "description": "Heading for Bluetooth pattern connection dialog"
+  },
+  "connect-pattern-input-label": {
+    "defaultMessage": "Colonne {colNum} : nombre de LED allumées sur l'écran Calliope mini",
+    "description": "Screen reader text for numeric pattern input"
+  },
+  "connect-pattern-subtitle": {
+    "defaultMessage": "Copiez le motif affiché sur le Calliope mini.",
+    "description": "Instruction for bluetooth pattern dialog"
+  },
+  "connect-popup": {
+    "defaultMessage": "Sélectionner le Calliope mini",
+    "description": "Instruction for dialog that previews the Bluetooth/WebUSB permission dialog"
+  },
+  "connect-popup-bluetooth-alt": {
+    "defaultMessage": "Dialogue de connexion Web Bluetooth avec l'élément  Calliope mini étiqueté 1 et le bouton Associer étiqueté 2",
+    "description": "Alt text"
+  },
+  "connect-popup-bluetooth-instruction2": {
+    "defaultMessage": "Sélectionnez « Associer »",
+    "description": "Instruction for dialog that previews the Bluetooth/WebUSB permission dialog"
+  },
+  "connect-popup-bluetooth-title": {
+    "defaultMessage": "Se connecter au Calliope mini via Web Bluetooth",
+    "description": "Instruction for dialog that previews the Bluetooth permission dialog"
+  },
+  "connect-popup-instruction-heading": {
+    "defaultMessage": "Dans la prochaine fenêtre",
+    "description": "Instruction for dialog that previews the Bluetooth/WebUSB permission dialog"
+  },
+  "connect-popup-instruction1": {
+    "defaultMessage": "Sélectionnez votre Calliope mini",
+    "description": "Instruction for dialog that previews the Bluetooth/WebUSB permission dialog"
+  },
+  "connect-popup-usb-bluetooth-data-collection-title": {
+    "defaultMessage": "Téléchargez le programme de collecte de données vers Calliope mini",
+    "description": "Instruction for dialog that previews the WebUSB permission dialog"
+  },
+  "connect-popup-usb-radio-data-collection-title": {
+    "defaultMessage": "Téléchargez le programme de collecte de données vers Calliope mini 1",
+    "description": "Instruction for dialog that previews the WebUSB permission dialog"
+  },
+  "connect-popup-usb-radio-link-title": {
+    "defaultMessage": "Téléchargez le programme de liaison radio vers Calliope mini 2",
+    "description": "Instruction for dialog that previews the WebUSB permission dialog"
+  },
+  "connect-popup-webusb-instruction2": {
+    "defaultMessage": "Sélectionnez « Connecter »",
+    "description": "Instruction for dialog that previews the Bluetooth/WebUSB permission dialog"
+  },
+  "connect-radio-data-collection-microbit-description": {
+    "defaultMessage": "Connectez le Calliope mini de collecte de données à cet ordinateur pour y télécharger votre programme MakeCode d'apprentissage automatique. Si vous portez le Calliope mini de collecte de données, vous devrez peut-être le retirer.",
+    "description": "Connect radio data collection Calliope mini dialog description"
+  },
+  "connect-radio-data-collection-microbit-title": {
+    "defaultMessage": "Connecter le câble USB au Calliope mini de collecte de données",
+    "description": "Connect radio data collection Calliope mini dialog title"
+  },
+  "connect-radio-heading": {
+    "defaultMessage": "Connexion des Calliope minis",
+    "description": "Text shown while radio link and data connection Calliope mini are being connected"
+  },
+  "connect-radio-link-heading": {
+    "defaultMessage": "Connecter le câble USB au Calliope mini 2",
+    "description": "Heading for connecting radio link Calliope mini cable"
+  },
+  "connect-radio-link-subtitle": {
+    "defaultMessage": "Connectez un deuxième Calliope mini à cet ordinateur à l'aide d'un câble USB afin que le programme de liaison radio puisse y être téléchargé. Ce Calliope mini de liaison radio communiquera avec le Calliope mini de collecte de données.",
+    "description": "Instruction for connecting radio link Calliope mini cable"
+  },
+  "connect-radio-start-heading": {
+    "defaultMessage": "Ce dont vous avez besoin pour vous connecter via la radio Calliope mini",
+    "description": "Connection dialog heading"
+  },
+  "connect-radio-start-requirements1": {
+    "defaultMessage": "2 Calliope minis",
+    "description": "Label for icon of two Calliope minis"
+  },
+  "connect-radio-start-requirements1-subtitle": {
+    "defaultMessage": "V3 uniquement",
+    "description": "Shown below 2 Calliope mini label for Calliope mini radio approach"
+  },
+  "connect-radio-start-requirements2-subtitle": {
+    "defaultMessage": "avec Internet et un port USB",
+    "description": "Shown below 'Computer' heading listing additional requirements"
+  },
+  "connect-radio-start-switch-bluetooth": {
+    "defaultMessage": "Se connecter en utilisant Web Bluetooth à la place",
+    "description": "Link to alternative connection method"
+  },
+  "connect-to-record": {
+    "defaultMessage": "Se connecter aux échantillons de données d'enregistrement",
+    "description": "Live graph disconnected Calliope mini status message for data samples page"
+  },
+  "connect-to-record-body": {
+    "defaultMessage": "Connectez un Calliope mini pour enregistrer un échantillon de données.",
+    "description": "Insufficient data modal content"
+  },
+  "connect-to-test-model": {
+    "defaultMessage": "Connectez-vous pour tester votre modèle ML",
+    "description": "Live graph disconnected Calliope mini status message for test model page"
+  },
+  "connect-to-tour-body": {
+    "defaultMessage": "Vous devez connecter un Calliope mini de collecte de données pour voir la visite.",
+    "description": "Prompt to connect the app to a Calliope mini"
+  },
+  "connect-troubleshoot": {
+    "defaultMessage": "Dépannage des problèmes de connexion à votre Calliope mini",
+    "description": "Link to support article for troubleshooting"
+  },
+  "connect-troubleshooting": {
+    "defaultMessage": "Dépannage",
+    "description": "Troubleshooting heading"
+  },
+  "connect-with-batteries": {
+    "defaultMessage": "avec des piles",
+    "description": "Under header 'Battery holder' this notes that batteries are required"
+  },
+  "connect-with-web-bluetooth": {
+    "defaultMessage": "Se connecter avec Web Bluetooth",
+    "description": "Connection dialog title"
+  },
+  "connecting": {
+    "defaultMessage": "Connexion…",
+    "description": "Text shown while waiting for bluetooth/radio connection"
+  },
+  "continue-makecode-action": {
+    "defaultMessage": "Continuer vers MakeCode",
+    "description": "Continue to MakeCode editor button text"
+  },
+  "cookies-action": {
+    "defaultMessage": "Cookies",
+    "description": "Action to show dialog to choose website cookie preferences"
+  },
+  "copied": {
+    "defaultMessage": "Copié",
+    "description": "Displayed as copy button text briefly after successful copy action"
+  },
+  "copy-action": {
+    "defaultMessage": "Copier",
+    "description": "Copy button text"
+  },
+  "data-actions-menu": {
+    "defaultMessage": "Actions de données",
+    "description": "Aria label for menu"
+  },
+  "data-collection-microbit": {
+    "defaultMessage": "Calliope mini de collecte de données",
+    "description": "Data collection Calliope mini image caption"
+  },
+  "data-collection-microbit-label": {
+    "defaultMessage": "diagramme montrant le Calliope mini de collecte de données connecté au poignet d'une personne",
+    "description": "Aria label for data collection image"
+  },
+  "data-connection-region": {
+    "defaultMessage": "Calliope mini de connexion de données",
+    "description": "Region label for data connection area"
+  },
+  "data-features-hide-action": {
+    "defaultMessage": "Masquer les fonctionnalités de données",
+    "description": "Hide data features button text"
+  },
+  "data-features-show-action": {
+    "defaultMessage": "Afficher les fonctionnalités des données",
+    "description": "Show data features button text"
+  },
+  "data-samples-actions-region": {
+    "defaultMessage": "Barre d'outils d'échantillons de données",
+    "description": "Region label for data samples actions"
+  },
+  "data-samples-label": {
+    "defaultMessage": "Échantillons de données",
+    "description": "Heading for data samples column"
+  },
+  "data-samples-label-tooltip-aria": {
+    "defaultMessage": "Info-bulle d'échantillons de données",
+    "description": "Aria label for data samples tooltip icon"
+  },
+  "data-samples-status-count": {
+    "defaultMessage": " {numSamples} échantillons enregistrés",
+    "description": "Data samples status text"
+  },
+  "data-samples-status-not-enough": {
+    "defaultMessage": "Au moins 3 requis",
+    "description": "Data samples status text"
+  },
+  "data-samples-title": {
+    "defaultMessage": "Échantillons de données",
+    "description": "Data samples page title"
+  },
+  "data-samples-tooltip": {
+    "defaultMessage": "Courtes collectes de données de mouvement d'une durée d'une seconde. Vos échantillons de données sont uniquement stockés sur votre ordinateur, ils ne sont envoyés à personne d'autre.",
+    "description": "Tooltip for data samples heading"
+  },
+  "default-project-name": {
+    "defaultMessage": "Sans titre",
+    "description": "Default project name"
+  },
+  "delete-action-aria": {
+    "defaultMessage": "Supprimer l'action \"{action}\"",
+    "description": "Aria label for action delete icon"
+  },
+  "delete-action-confirm-heading": {
+    "defaultMessage": "Confirmer l'action de suppression",
+    "description": "Confirmation dialog heading"
+  },
+  "delete-action-confirm-text": {
+    "defaultMessage": "Voulez-vous supprimer l'action \"{action} \" ?",
+    "description": "Confirmation dialog text"
+  },
+  "delete-data-samples-action": {
+    "defaultMessage": "Supprimer tous les échantillons de données",
+    "description": "Menu item to delete data samples"
+  },
+  "delete-data-samples-confirm-heading": {
+    "defaultMessage": "Confirmer la suppression de tous les échantillons de données",
+    "description": "Confirmation dialog heading"
+  },
+  "delete-data-samples-confirm-text": {
+    "defaultMessage": "Voulez-vous supprimer tous les échantillons de données ?",
+    "description": "Confirmation dialog text"
+  },
+  "delete-recording-aria": {
+    "defaultMessage": "Supprimer l'enregistrement {sample} sur {numSamples} pour l'action \"{action}\"",
+    "description": "Aria label for data sample delete action"
+  },
+  "disconnect-action": {
+    "defaultMessage": "Se déconnecter",
+    "description": "Disconnect (from bluetooth/radio) action"
+  },
+  "disconnected-during-recording": {
+    "defaultMessage": "Calliope mini déconnecté pendant l'enregistrement",
+    "description": "Error when the Calliope mini is disconnected during recording"
+  },
+  "disconnected-warning-bluetooth-heading": {
+    "defaultMessage": "Connexion Calliope mini de collecte de données perdue",
+    "description": "Dialog heading"
+  },
+  "disconnected-warning-bluetooth1": {
+    "defaultMessage": "La connexion avec le Calliope mini de collecte de données a été perdue.",
+    "description": "Dialog text"
+  },
+  "disconnected-warning-bluetooth2": {
+    "defaultMessage": "Veuillez vérifier que le Calliope mini :",
+    "description": "Heading for list of things to check"
+  },
+  "disconnected-warning-bluetooth3": {
+    "defaultMessage": "est allumé (la lumière rouge à l'arrière du Calliope mini devrait être allumée)",
+    "description": "List item, one of several things to check about the Calliope mini"
+  },
+  "disconnected-warning-bluetooth4": {
+    "defaultMessage": "est proche de l'ordinateur",
+    "description": "List item, one of several things to check about the Calliope mini"
+  },
+  "disconnected-warning-bridge-heading": {
+    "defaultMessage": "Connexion Calliope mini de liaison radio perdue",
+    "description": "Connection error dialog"
+  },
+  "disconnected-warning-bridge1": {
+    "defaultMessage": "La connexion avec le Calliope mini connecté à votre ordinateur a été perdue.",
+    "description": "Connection error dialog"
+  },
+  "disconnected-warning-remote-heading": {
+    "defaultMessage": "Connexion Calliope mini de collecte de données perdue",
+    "description": "Connection error dialog"
+  },
+  "disconnected-warning-remote1": {
+    "defaultMessage": "La connexion avec le Calliope mini de collecte de données a été perdue.",
+    "description": "Connection error dialog"
+  },
+  "dont-show-again": {
+    "defaultMessage": "Ne plus afficher ce message",
+    "description": "Text to never show a dialog again"
+  },
+  "download-data-samples-action": {
+    "defaultMessage": "Télécharger tous les échantillons de données",
+    "description": "Download action"
+  },
+  "download-project-choose-microbit-subtitle": {
+    "defaultMessage": "Le téléchargement de votre projet sur le même Calliope mini déconnectera le Calliope mini de l'outil. Vous devrez reconnecter le Calliope mini si vous souhaitez enregistrer d'autres échantillons de données.",
+    "description": "Download project choose Calliope mini dialog subtitle"
+  },
+  "download-project-choose-microbit-title": {
+    "defaultMessage": "Quel Calliope mini voulez-vous utiliser ?",
+    "description": "Download project choose Calliope mini dialog title"
+  },
+  "download-project-different-microbit-option": {
+    "defaultMessage": "Calliope mini différent",
+    "description": "Download project different Calliope mini option"
+  },
+  "download-project-intro-description": {
+    "defaultMessage": "Votre programme comprend le modèle d'apprentissage automatique que vous avez créé. Le modèle fonctionne sur le Calliope mini pour que vous puissiez l'utiliser sans être connecté à {appNameFull}.",
+    "description": "Download project intro dialog description"
+  },
+  "download-project-intro-title": {
+    "defaultMessage": "Télécharger votre projet MakeCode d'apprentissage automatique",
+    "description": "Download project intro dialog title"
+  },
+  "download-project-same-microbit-option": {
+    "defaultMessage": "Même Calliope mini",
+    "description": "Download project same Calliope mini option"
+  },
+  "downloading-data-collection-header": {
+    "defaultMessage": "Téléchargement du programme de collecte de données",
+    "description": "Progress text"
+  },
+  "downloading-header": {
+    "defaultMessage": "Téléchargement du programme vers Calliope mini",
+    "description": "Progress text"
+  },
+  "downloading-radio-link-header": {
+    "defaultMessage": "Téléchargement du programme de liaison radio",
+    "description": "Progress text"
+  },
+  "downloading-subtitle": {
+    "defaultMessage": "Veuillez patienter. Téléchargement du programme sur le Calliope mini.",
+    "description": "Progress text"
+  },
+  "edit-in-makecode-action": {
+    "defaultMessage": "Modifier dans MakeCode",
+    "description": "Edit in MakeCode button text"
+  },
+  "estimated-action-aria": {
+    "defaultMessage": "Action estimée : \"{action}\"",
+    "description": "Aria live text for the current estimated action"
+  },
+  "estimated-action-label": {
+    "defaultMessage": "Action estimée",
+    "description": "Heading for estimated action area next to the live graph"
+  },
+  "estimated-action-label-tooltip-aria": {
+    "defaultMessage": "Info-bulle d'action estimée",
+    "description": "Aria label for estimated action tooltip icon"
+  },
+  "estimated-action-tooltip": {
+    "defaultMessage": "Il s'agit de l'action que le modèle pense que vous êtes en train de faire.",
+    "description": "Tooltip for the estimated action heading"
+  },
+  "feedback": {
+    "defaultMessage": "Votre avis",
+    "description": "Action to open a feedback dialog"
+  },
+  "fingerprint-acc-x-tooltip": {
+    "defaultMessage": "Somme des données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-acc-y-tooltip": {
+    "defaultMessage": "Somme des données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-acc-z-tooltip": {
+    "defaultMessage": "Somme des données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-max-x-tooltip": {
+    "defaultMessage": "Point maximum parmi tous les points de données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-max-y-tooltip": {
+    "defaultMessage": "Point maximum parmi tous les points de données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-max-z-tooltip": {
+    "defaultMessage": "Point maximum parmi tous les points de données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-mean-x-tooltip": {
+    "defaultMessage": "Valeur moyenne pour les données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-mean-y-tooltip": {
+    "defaultMessage": "Valeur moyenne pour les données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-mean-z-tooltip": {
+    "defaultMessage": "Valeur moyenne pour les données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-min-x-tooltip": {
+    "defaultMessage": "Point minimum parmi tous les points de données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-min-y-tooltip": {
+    "defaultMessage": "Point minimum parmi tous les points de données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-min-z-tooltip": {
+    "defaultMessage": "Point minimum parmi tous les points de données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-peaks-x-tooltip": {
+    "defaultMessage": "Nombre d'extrêmes parmi tous les points de données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-peaks-y-tooltip": {
+    "defaultMessage": "Nombre d'extrêmes parmi tous les points de données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-peaks-z-tooltip": {
+    "defaultMessage": "Nombre d'extrêmes parmi tous les points de données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-rms-x-tooltip": {
+    "defaultMessage": "Valeur quadratique moyenne pour tous les points de données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-rms-y-tooltip": {
+    "defaultMessage": "Valeur quadratique moyenne pour tous les points de données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-rms-z-tooltip": {
+    "defaultMessage": "Valeur quadratique moyenne pour tous les points de données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-std-x-tooltip": {
+    "defaultMessage": "Écart moyen par rapport à 0 entre tous les points de données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-std-y-tooltip": {
+    "defaultMessage": "Écart moyen par rapport à 0 entre tous les points de données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-std-z-tooltip": {
+    "defaultMessage": "Écart moyen par rapport à 0 entre tous les points de données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-zcr-x-tooltip": {
+    "defaultMessage": "Vitesse à laquelle l'accélération passe d'une valeur positive à une valeur négative pour les points de données dans la direction x",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-zcr-y-tooltip": {
+    "defaultMessage": "Vitesse à laquelle l'accélération passe d'une valeur positive à une valeur négative pour les points de données dans la direction y",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "fingerprint-zcr-z-tooltip": {
+    "defaultMessage": "Vitesse à laquelle l'accélération passe d'une valeur positive à une valeur négative pour les points de données dans la direction z",
+    "description": "Tooltip for data feature of a recording"
+  },
+  "firmware-outdated-content1": {
+    "defaultMessage": "La connexion au Calliope mini a échoué car le micrologiciel sur votre Calliope mini est trop ancien.",
+    "description": "Connection error dialog"
+  },
+  "firmware-outdated-content2": {
+    "defaultMessage": "Vous devez <link>mettre à jour le micrologiciel</link> avant de pouvoir vous connecter à ce Calliope mini.",
+    "description": "Connection error dialog"
+  },
+  "firmware-outdated-heading": {
+    "defaultMessage": "Mise à jour du micrologiciel requise",
+    "description": "Connection error dialog"
+  },
+  "get-started-action": {
+    "defaultMessage": "C'est parti",
+    "description": "Get started action"
+  },
+  "go-action": { "defaultMessage": "Aller", "description": "Go action" },
+  "graph-color-scheme": {
+    "defaultMessage": "Schéma de couleurs du graphique",
+    "description": "Graph colour scheme setting label"
+  },
+  "graph-color-scheme-color-blind-1": {
+    "defaultMessage": "Variante daltonienne 1",
+    "description": "Graph colour scheme option"
+  },
+  "graph-color-scheme-color-blind-2": {
+    "defaultMessage": "Variante daltonienne 2",
+    "description": "Graph colour scheme option"
+  },
+  "graph-color-scheme-default": {
+    "defaultMessage": "Par défaut (rouge, bleu, vert)",
+    "description": "Graph colour scheme option"
+  },
+  "graph-line-scheme": {
+    "defaultMessage": "Style de ligne graphique",
+    "description": "Graph line scheme setting label"
+  },
+  "graph-line-scheme-accessible": {
+    "defaultMessage": "Lignes accessibles (pleines, pointillées, points)",
+    "description": "Graph line scheme option"
+  },
+  "graph-line-scheme-solid": {
+    "defaultMessage": "Lignes pleines",
+    "description": "Graph line scheme option"
+  },
+  "graph-line-weight": {
+    "defaultMessage": "Épaisseur de la ligne graphique",
+    "description": "Graph line weight setting label"
+  },
+  "graph-line-weight-default": {
+    "defaultMessage": "Par défaut",
+    "description": "Graph line weight option"
+  },
+  "graph-line-weight-thick": {
+    "defaultMessage": "Épais",
+    "description": "Graph line weight option"
+  },
+  "graph-preview": {
+    "defaultMessage": "Aperçu du graphique",
+    "description": "Label for preview of the graph shown in the settings dialog"
+  },
+  "help-label": {
+    "defaultMessage": "Aide",
+    "description": "Help icon aria label"
+  },
+  "help-support": {
+    "defaultMessage": "Aide et support",
+    "description": "Link or menu item link to support site"
+  },
+  "help-translate": {
+    "defaultMessage": "Contribuer à la traduction",
+    "description": "Help translate  menu option text"
+  },
+  "home-action": {
+    "defaultMessage": "Accueil",
+    "description": "Home button text"
+  },
+  "homepage": {
+    "defaultMessage": "Page d’accueil",
+    "description": "Link to home page"
+  },
+  "homepage-alt": {
+    "defaultMessage": "graphique montrant les lignes x, y, z du graphique représentant les données de l'accéléromètre Calliope mini avec le tapement des mains superposées",
+    "description": "Alt text for image in homepage"
+  },
+  "homepage-alt-graph": {
+    "defaultMessage": "graphique montrant les lignes graphiques x, y, z représentant les données de l'accéléromètre Calliope mini",
+    "description": "Alt text for image in homepage"
+  },
+  "homepage-alt-hands": {
+    "defaultMessage": "taper dans les mains",
+    "description": "Alt text for image in homepage"
+  },
+  "homepage-description": {
+    "defaultMessage": "Entraînez un modèle d'apprentissage automatique sur vos propres données de mouvement et exécutez-le sur votre Calliope mini.",
+    "description": "Home page description"
+  },
+  "homepage-how-it-works": {
+    "defaultMessage": "Comment ça marche",
+    "description": "Home page section heading"
+  },
+  "homepage-how-it-works-paragraph": {
+    "defaultMessage": "Regardez la vidéo pour commencer. Apprenez-en plus dans le <link>guide de l'utilisateur</link>.",
+    "description": "Home page content under the video"
+  },
+  "homepage-projects": {
+    "defaultMessage": "Projets",
+    "description": "Home page section heading"
+  },
+  "homepage-projects-more": {
+    "defaultMessage": "Découvrez plus de <link>contenu et de ressources à propos du Calliope mini et de l'IA</link>.",
+    "description": "Link back to AI landing page"
+  },
+  "homepage-step-by-step": {
+    "defaultMessage": "Étape par étape",
+    "description": "Home page section heading"
+  },
+  "homepage-subtitle": {
+    "defaultMessage": "Créez une IA sur votre  Calliope mini en utilisant le mouvement et l'apprentissage automatique.",
+    "description": "Home page subtitle"
+  },
+  "homepage-video-alt": {
+    "defaultMessage": "Vidéo d'introduction",
+    "description": "Home page video alt text"
+  },
+  "import-data-samples-action": {
+    "defaultMessage": "Importer des échantillons de données",
+    "description": "Data samples action"
+  },
+  "import-error-dialog-content": {
+    "defaultMessage": "Seuls les fichiers MakeCode hex ou les fichiers d'échantillons de données (.json) peuvent être ouverts par {appNameFull}.",
+    "description": "Content of import error dialog"
+  },
+  "import-error-dialog-title": {
+    "defaultMessage": "Type de fichier non pris en charge",
+    "description": "Title of import error dialog"
+  },
+  "incompatible-device-body-alt": {
+    "defaultMessage": "Revenez en arrière pour sélectionner un autre Calliope mini, ou <link>enregistrer le projet hex</link> qui pourra être téléchargé ultérieurement sur un Calliope mini V3.",
+    "description": "Incompatible device dialog body text"
+  },
+  "incompatible-device-body1": {
+    "defaultMessage": "Continuez vers MakeCode pour modifier le programme. Vous pouvez ensuite enregistrer le projet hex qui peut être téléchargé sur un Calliope mini V3.",
+    "description": "Incompatible device dialog body text"
+  },
+  "incompatible-device-body2": {
+    "defaultMessage": "Ou alors, vous pouvez aussi <link>enregistrer le projet hex</link> sans utiliser MakeCode.",
+    "description": "Incompatible device dialog body text"
+  },
+  "incompatible-device-heading": {
+    "defaultMessage": "Appareil incompatible",
+    "description": "Incompatible device dialog heading"
+  },
+  "incompatible-device-subtitle": {
+    "defaultMessage": "Vous utilisez un Calliope mini V1/V2/V3, mais les projets d'apprentissage automatique ont besoin du processeur plus rapide sur un Calliope mini V3. <link>En savoir plus sur les versions de Calliope mini.</link>",
+    "description": "Incompatible device dialog subtitle"
+  },
+  "insufficient-data-body": {
+    "defaultMessage": "Vous avez besoin d'au moins 3 échantillons de données pour 2 actions pour entraîner le modèle.",
+    "description": "Insufficient data modal content"
+  },
+  "insufficient-data-title": {
+    "defaultMessage": "Vous n'avez pas assez de données",
+    "description": "Insufficient data modal title"
+  },
+  "language": {
+    "defaultMessage": "Langue",
+    "description": "Language option text"
+  },
+  "language-fully-supported-heading": {
+    "defaultMessage": "Entièrement pris en charge",
+    "description": "Fully supported languages heading text"
+  },
+  "language-partially-supported-heading": {
+    "defaultMessage": "Partiellement pris en charge",
+    "description": "Partially supported languages heading text"
+  },
+  "language-support-checked": {
+    "defaultMessage": "Pris en charge",
+    "description": "Aria label for ticked checkbox for language support"
+  },
+  "language-support-unchecked": {
+    "defaultMessage": "Non pris en charge",
+    "description": "Aria label for unticked checkbox for language support"
+  },
+  "language-supported-for": {
+    "defaultMessage": "Traductions prises en charge pour :",
+    "description": "Text introducing list of translated areas for a given language (areas:  MakeCode, Calliope mini ML-Machine UI itself)"
+  },
+  "language-toast-title": {
+    "defaultMessage": "La langue n'est pas entièrement prise en charge",
+    "description": "Language support toast notification title"
+  },
+  "learn-about-firewall-requirements-action": {
+    "defaultMessage": "En savoir plus sur les exigences du pare-feu",
+    "description": "Link to support article for firewall requirements"
+  },
+  "led-icon-option-angry": {
+    "defaultMessage": "Fâché",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-asleep": {
+    "defaultMessage": "Endormi",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-butterfly": {
+    "defaultMessage": "Papillon",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-chessboard": {
+    "defaultMessage": "Échiquier",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-confused": {
+    "defaultMessage": "Confus",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-cow": {
+    "defaultMessage": "Vache",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-diamond": {
+    "defaultMessage": "Diamant",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-duck": {
+    "defaultMessage": "Canard",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-eighthnote": {
+    "defaultMessage": "Huitième Note",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-fabulous": {
+    "defaultMessage": "Formidable",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-ghost": {
+    "defaultMessage": "Fantôme",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-giraffe": {
+    "defaultMessage": "Girafe",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-happy": {
+    "defaultMessage": "Heureux",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-heart": {
+    "defaultMessage": "Cœur",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-house": {
+    "defaultMessage": "Maison",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-lefttriangle": {
+    "defaultMessage": "Triangle gauche",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-meh": {
+    "defaultMessage": "Bof",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-no": {
+    "defaultMessage": "Non",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-off": {
+    "defaultMessage": "Éteint",
+    "description": "Icon option."
+  },
+  "led-icon-option-pitchfork": {
+    "defaultMessage": "Fourche",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-quarternote": {
+    "defaultMessage": "Note noire",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-rabbit": {
+    "defaultMessage": "Lapin",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-rollerskate": {
+    "defaultMessage": "Patins à roulettes",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-sad": {
+    "defaultMessage": "Triste",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-scissors": {
+    "defaultMessage": "Ciseaux",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-silly": {
+    "defaultMessage": "Stupide",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-skull": {
+    "defaultMessage": "Crâne",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-smalldiamond": {
+    "defaultMessage": "Petit diamant",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-smallheart": {
+    "defaultMessage": "Petit cœur",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-smallsquare": {
+    "defaultMessage": "Petit carré",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-snake": {
+    "defaultMessage": "Serpent",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-square": {
+    "defaultMessage": "Carré",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-stickfigure": {
+    "defaultMessage": "Personnage en bâton",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-surprised": {
+    "defaultMessage": "Surpris",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-sword": {
+    "defaultMessage": "Épée",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-target": {
+    "defaultMessage": "Cible",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-tortoise": {
+    "defaultMessage": "Tortue",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-triangle": {
+    "defaultMessage": "Triangle",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-tshirt": {
+    "defaultMessage": "T-shirt",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-umbrella": {
+    "defaultMessage": "Parapluie",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "led-icon-option-yes": {
+    "defaultMessage": "Oui",
+    "description": "Makecode icon option. The translation should match MakeCode translations."
+  },
+  "live-data-graph": {
+    "defaultMessage": "Graphique de données en temps réel",
+    "description": "Title for live data graph"
+  },
+  "live-graph": {
+    "defaultMessage": "Graphique en temps réel",
+    "description": "Heading for live graph"
+  },
+  "live-graph-tooltip": {
+    "defaultMessage": "Ce graphique montre les données de mouvement de l'accéléromètre du Calliope mini en temps réel. Essayez de déplacer votre Calliope mini de collecte de données pour voir le changement des axes X, Y et Z. Chaque ligne colorée représente une direction différente (dimension) dans laquelle vous déplacez le Calliope mini.",
+    "description": "Tooltip for live graph heading"
+  },
+  "live-graph-tooltip-aria": {
+    "defaultMessage": "Info-bulle graphique en temps réel",
+    "description": "Aria label for live graph tooltip icon"
+  },
+  "loading": {
+    "defaultMessage": "Chargement",
+    "description": "Aria label for loading spinner"
+  },
+  "main-menu": {
+    "defaultMessage": "Menu principal",
+    "description": "Main menu label"
+  },
+  "makecode-back-alt": {
+    "defaultMessage": "Icône de la flèche gauche pour revenir à MakeCode",
+    "description": "Testing model page title"
+  },
+  "makecode-block-alt-prefix": {
+    "defaultMessage": "Bloc MakeCode :",
+    "description": "Makecode block alt text prefix"
+  },
+  "makecode-block-show-icon": {
+    "defaultMessage": "montrer l'icône",
+    "description": "Makecode block text. The translation should match MakeCode translations."
+  },
+  "makecode-load-error-dialog-body": {
+    "defaultMessage": "{appNameFull} n'a pas réussi à charger MakeCode. Veuillez vérifier votre connexion Internet, rechargez la page puis réessayez.",
+    "description": "Content of MakeCode load error dialog"
+  },
+  "makecode-load-error-dialog-title": {
+    "defaultMessage": "Impossible de charger  MakeCode",
+    "description": "Title of MakeCode load error dialog"
+  },
+  "microbit-not-connected": {
+    "defaultMessage": "Votre Calliope mini n'est pas connecté",
+    "description": "Live graph disconnected Calliope mini status message"
+  },
+  "ml.onStart|block": {
+    "defaultMessage": "au démarrage de ML $event",
+    "description": "This string should be a Crowdin duplicate of the MakeCode extension block with the same text and use the same translation."
+  },
+  "more-edit-in-makecode-options": {
+    "defaultMessage": "Plus de modifications dans les options MakeCode",
+    "description": "Aria label for the additional actions menu to the right of the Edit in MakeCode button"
+  },
+  "name-action-hint": {
+    "defaultMessage": "Nommez une action que vous voulez que le Calliope mini reconnaisse",
+    "description": "Hint shown when you have an unnamed action"
+  },
+  "name-project": {
+    "defaultMessage": "Donnez un nom à votre projet",
+    "description": "Name your project header"
+  },
+  "name-text": {
+    "defaultMessage": "Nom",
+    "description": "Header for name field"
+  },
+  "name-used-when": {
+    "defaultMessage": "Ce nom est utilisé lorsque vous enregistrez un fichier hex.",
+    "description": "Text under project name field"
+  },
+  "new-session-setup-description": {
+    "defaultMessage": "Le démarrage d'une nouvelle session écrasera votre session existante. Vous pouvez donc commencer par <link>enregistrer votre session existante</link>.",
+    "description": "New session setup description"
+  },
+  "new-session-setup-title": {
+    "defaultMessage": "Configuration d'une nouvelle session",
+    "description": "New session setup title"
+  },
+  "newpage-continue-session-subtitle": {
+    "defaultMessage": "Utilisez un fichier hex ou un fichier d’échantillons de données que vous avez enregistré sur votre ordinateur pour continuer une session.",
+    "description": "Continue session subtitle"
+  },
+  "newpage-continue-session-title": {
+    "defaultMessage": "Continuer la session enregistrée",
+    "description": "Continue session title"
+  },
+  "newpage-last-session-date": {
+    "defaultMessage": "<strong>Date :</strong> {date}",
+    "description": "Last session date label"
+  },
+  "newpage-last-session-name": {
+    "defaultMessage": "<strong>Nom</strong> : {name}",
+    "description": "Last session name label"
+  },
+  "newpage-last-session-none": {
+    "defaultMessage": "Aucune session trouvée",
+    "description": "Last session not found text"
+  },
+  "newpage-last-session-title": {
+    "defaultMessage": "Ouvrir la dernière session",
+    "description": "Open last session title"
+  },
+  "newpage-new-session-subtitle": {
+    "defaultMessage": "Connectez votre Calliope mini et collectez des données de mouvement pour créer un modèle d'apprentissage automatique.",
+    "description": "Start new session subtitle"
+  },
+  "newpage-new-session-title": {
+    "defaultMessage": "Nouvelle session",
+    "description": "Start new session title"
+  },
+  "newpage-section-one-title": {
+    "defaultMessage": "Choisir là où vous vous êtes arrêté",
+    "description": "Homepage section one title"
+  },
+  "newpage-section-two-title": {
+    "defaultMessage": "Commencer quelque chose de nouveau",
+    "description": "Homepage section two title"
+  },
+  "newpage-title": {
+    "defaultMessage": "Nouvelle session",
+    "description": "New page title"
+  },
+  "next-action": {
+    "defaultMessage": "Suivant",
+    "description": "Next button text for dialogs and similar"
+  },
+  "no-data-samples": {
+    "defaultMessage": "Aucun échantillon de données",
+    "description": "Empty data samples page status text"
+  },
+  "not-create-ai-hex-import-dialog-content": {
+    "defaultMessage": "Ce projet ne contenait pas d'échantillons de données, donc seul le code a été ouvert. Vous devez entraîner un modèle avant de pouvoir utiliser le code.",
+    "description": "Content of import non-ML-Machine hex dialog"
+  },
+  "not-create-ai-hex-import-dialog-title": {
+    "defaultMessage": "Votre projet MakeCode a été importé",
+    "description": "Title of import non-ML-Machine hex dialog"
+  },
+  "not-found": {
+    "defaultMessage": "Page d'accueil {appNameFull}",
+    "description": "Page not found link text"
+  },
+  "not-found-title": {
+    "defaultMessage": "Page introuvable",
+    "description": "Page not found page title"
+  },
+  "open-file-action": {
+    "defaultMessage": "Ouvrir…",
+    "description": "Open file button text"
+  },
+  "open-file-dropped": {
+    "defaultMessage": "Ouvrir le fichier lorsqu’il est déposé",
+    "description": "Aria label for file drop target"
+  },
+  "other-tabs-body1": {
+    "defaultMessage": "Un autre processus est connecté à cet appareil.",
+    "description": "Connection error dialog"
+  },
+  "other-tabs-body2": {
+    "defaultMessage": "Fermez tous les autres onglets qui peuvent utiliser WebUSB (par exemple MakeCode, Python Editor, {appNameShort}), ou débranchez et rebranchez le Calliope mini avant de réessayer.",
+    "description": "Connection error dialog"
+  },
+  "other-tabs-heading": {
+    "defaultMessage": "Se connecter via WebUSB",
+    "description": "Connection error dialog"
+  },
+  "privacy": {
+    "defaultMessage": "Politique de confidentialité",
+    "description": "Link to view privacy policy"
+  },
+  "project-loaded": {
+    "defaultMessage": "Projet chargé",
+    "description": "Toast when a new project is loaded"
+  },
+  "project-name-not-empty": {
+    "defaultMessage": "Le nom du projet ne peut pas être vide",
+    "description": "Validation message for project name"
+  },
+  "radio-link-microbit": {
+    "defaultMessage": "Calliope mini de liaison radio",
+    "description": "Radio link Calliope mini image caption"
+  },
+  "radio-link-microbit-label": {
+    "defaultMessage": "diagramme montrant le Calliope mini de liaison radio connecté à un ordinateur",
+    "description": "Aria label for radio link image"
+  },
+  "recognition-point-label": {
+    "defaultMessage": "Point de reconnaissance :",
+    "description": "Label for the slider for the recognition point"
+  },
+  "reconnect-action": {
+    "defaultMessage": "Se reconnecter",
+    "description": "Button text to reconnect a Calliope mini over Bluetooth/radio"
+  },
+  "reconnect-failed-bluetooth-heading": {
+    "defaultMessage": "Impossible de se reconnecter au Calliope mini de collecte de données",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-bluetooth1": {
+    "defaultMessage": "La connexion au Calliope mini de collecte de données n'a pas pu être rétablie.",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-bridge-heading": {
+    "defaultMessage": "Impossible de se reconnecter au Calliope mini de liaison radio",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-bridge1": {
+    "defaultMessage": "La connexion avec le Calliope mini connecté à votre ordinateur n'a pas pu être rétablie.",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-radio-heading": {
+    "defaultMessage": "Impossible de se reconnecter au Calliope mini",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-remote-heading": {
+    "defaultMessage": "Impossible de se reconnecter au Calliope mini de collecte de données",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-remote1": {
+    "defaultMessage": "La connexion au Calliope mini de collecte de données n'a pas pu être rétablie.",
+    "description": "Connection error dialog"
+  },
+  "reconnect-failed-subtitle": {
+    "defaultMessage": "Suivez ces instructions pour redémarrer le processus de connexion.",
+    "description": "Connection error dialog"
+  },
+  "reconnecting": {
+    "defaultMessage": "Reconnexion…",
+    "description": "Shown while reconnecting"
+  },
+  "record-action": {
+    "defaultMessage": "Enregistrer",
+    "description": "Record button text"
+  },
+  "record-action-aria": {
+    "defaultMessage": "Enregistrer les données pour l'action \"{action}\"",
+    "description": "Aria label for record button"
+  },
+  "record-hint": {
+    "defaultMessage": "Appuyez pour enregistrer un échantillon de données.",
+    "description": "Hint when you have named the first action but not recorded any data samples"
+  },
+  "record-hint-button-b": {
+    "defaultMessage": "Appuyez pour enregistrer un échantillon de données ou appuyez sur le bouton B de votre Calliope mini de collecte de données.",
+    "description": "Hint when you have named the first action but not recorded any data samples and have a Calliope mini connected"
+  },
+  "record-samples": {
+    "defaultMessage": "Enregistrer {numSamples} échantillons ",
+    "description": "Additional recording action text"
+  },
+  "record-samples-help": {
+    "defaultMessage": "Chaque échantillon a son propre compte à rebours",
+    "description": "Help text for additional recording action"
+  },
+  "record-seconds": {
+    "defaultMessage": "Enregistrer pendant {numSeconds} secondes",
+    "description": "Additional recording action text"
+  },
+  "record-seconds-help": {
+    "defaultMessage": "Déplacer continuellement pour obtenir {numSamples} échantillons",
+    "description": "Help text for additional recording action"
+  },
+  "recording": {
+    "defaultMessage": "Enregistrement",
+    "description": "Shown during recording"
+  },
+  "recording-complete": {
+    "defaultMessage": "Terminé",
+    "description": "Text shown when data recording complete"
+  },
+  "recording-data-for": {
+    "defaultMessage": "Enregistrer les données pour l'action \"{action}\"",
+    "description": "Text in recording dialog"
+  },
+  "recording-data-for-numbered": {
+    "defaultMessage": "Enregistrement {sample} sur {numSamples} pour l'action \"{action}\"",
+    "description": "Text in recording dialog"
+  },
+  "recording-fingerprint-label": {
+    "defaultMessage": "carte thermique montrant les fonctionnalités des données de l'accéléromètre Calliope mini x, y, z pour un enregistrement",
+    "description": "Label for recording fingerprint heatmap"
+  },
+  "recording-graph-label": {
+    "defaultMessage": "graphique montrant les données de l'accéléromètre Calliope mini x, y z pour un enregistrement",
+    "description": "Label for recording graph"
+  },
+  "recording-options-aria": {
+    "defaultMessage": "Plus d'options d'enregistrement pour l'action \"{action}\"",
+    "description": "Aria label for more recording options button"
+  },
+  "reload-action": {
+    "defaultMessage": "Recharger",
+    "description": "Reload button text"
+  },
+  "reset-to-default-action": {
+    "defaultMessage": "Réinitialiser les blocs par défaut",
+    "description": "Reset to default blocks button text"
+  },
+  "restore-defaults-action": {
+    "defaultMessage": "Restaurer les valeurs par défaut pour tous les paramètres",
+    "description": "Restore default button text"
+  },
+  "restore-defaults-confirm-action": {
+    "defaultMessage": "Restaurer par défaut",
+    "description": "Restore default settings confirm button text"
+  },
+  "restore-defaults-confirm-body": {
+    "defaultMessage": "Voulez-vous restaurer les valeurs par défaut pour tous les paramètres ?",
+    "description": "Restore default settings confirmation dialog body text"
+  },
+  "restore-defaults-confirm-heading": {
+    "defaultMessage": "Restaurer les paramètres par défaut",
+    "description": "Restore default settings confirmation dialog title"
+  },
+  "restore-defaults-helper": {
+    "defaultMessage": "Le contenu de l'aide précédemment rejeté peut être de nouveau affiché.",
+    "description": "Restore default settings helper text"
+  },
+  "save-action": {
+    "defaultMessage": "Enregistrer",
+    "description": "Label for action that saves the project as a file the user downloads"
+  },
+  "save-hex-dialog-heading": {
+    "defaultMessage": "Enregistrer le projet en tant que fichier hex",
+    "description": "Heading for the dialog shown when saving a hex file"
+  },
+  "save-hex-dialog-message1": {
+    "defaultMessage": "Le téléchargement contient vos actions, des échantillons de données et votre projet MakeCode. Ouvrez-le dans {appNameFull} pour continuer à travailler.",
+    "description": "Text in the dialog shown when saving a hex file"
+  },
+  "save-hex-dialog-message2": {
+    "defaultMessage": "Vous pouvez également l'ouvrir avec  MakeCode si vous ne devez pas modifier les actions et les échantillons de données.",
+    "description": "Text in the dialog shown when saving a hex file"
+  },
+  "saving-description": {
+    "defaultMessage": "Votre téléchargement sera bientôt prêt.",
+    "description": "Saving progress dialog text"
+  },
+  "saving-title": {
+    "defaultMessage": "Enregistrement…",
+    "description": "Saving progress title"
+  },
+  "saving-toast-title": {
+    "defaultMessage": "Votre fichier hex a été téléchargé",
+    "description": "Notification after a hex file has been downloaded"
+  },
+  "select-icon-action-aria": {
+    "defaultMessage": "Choisir l'icône pour l'action \"{action}\"",
+    "description": "Aria label for pick icon button"
+  },
+  "select-icon-action-untitled-aria": {
+    "defaultMessage": "Choisir l'icône pour l'action sans titre",
+    "description": "Aria label for pick icon button"
+  },
+  "select-icon-option-action-aria": {
+    "defaultMessage": "Sélectionnez l'icône \"{iconName}\"",
+    "description": "Aria label for icon option"
+  },
+  "settings": {
+    "defaultMessage": "Paramètres",
+    "description": "Text for settings dialog header and menu item"
+  },
+  "settings-menu-action": {
+    "defaultMessage": "Menu d'actions des paramètres",
+    "description": "Label for settings actions menu button"
+  },
+  "show-graphs-checkbox-label-text": {
+    "defaultMessage": "Afficher les graphiques",
+    "description": "Show graphs checkbox label text"
+  },
+  "simple-ai-exercise-timer-resource-title": {
+    "defaultMessage": "Minuteur d'exercice IA simple",
+    "description": "Home page resource card title"
+  },
+  "skip-tour-action": {
+    "defaultMessage": "Passer la visite",
+    "description": "Skip tour button text"
+  },
+  "software-versions": {
+    "defaultMessage": "Versions logicielles",
+    "description": "Software versions text"
+  },
+  "start-session-action": {
+    "defaultMessage": "Démarrer la session",
+    "description": "Start session button text"
+  },
+  "start-training-action": {
+    "defaultMessage": "Démarrer l'entrainement",
+    "description": "Start training button text"
+  },
+  "steps-alt": {
+    "defaultMessage": "diagramme montrant le processus itératif de collecte de données, d'entraînement d'un modèle, de test du modèle et d'amélioration du modèle en améliorant les données collectées avant de finalement coder en utilisant le modèle.",
+    "description": "Alt text for the step-by-step home page diagram"
+  },
+  "steps-code": {
+    "defaultMessage": "Coder",
+    "description": "Step in home page diagram"
+  },
+  "steps-collect-data": {
+    "defaultMessage": "Collecter des données",
+    "description": "Step in home page diagram"
+  },
+  "steps-improve": {
+    "defaultMessage": "Améliorer",
+    "description": "Step in home page diagram"
+  },
+  "steps-test-model": {
+    "defaultMessage": "Tester le modèle",
+    "description": "Step in home page diagram"
+  },
+  "steps-train": {
+    "defaultMessage": "Entraîner",
+    "description": "Step in home page diagram"
+  },
+  "stop-recording-action": {
+    "defaultMessage": "Arrêter l'enregistrement",
+    "description": "Button label to stop recording movement data while recording multiple samples"
+  },
+  "support-request": {
+    "defaultMessage": "Veuillez <link>formuler une demande de support</link>.",
+    "description": "Support request link text"
+  },
+  "terms": {
+    "defaultMessage": "Conditions d’utilisation",
+    "description": "Link or menu item link to view terms of use"
+  },
+  "testing-model-actions-region": {
+    "defaultMessage": "Barre d'outils du test du modèle",
+    "description": "Region label for testing model actions"
+  },
+  "testing-model-title": {
+    "defaultMessage": "Test du modèle",
+    "description": "Testing model page title"
+  },
+  "tour-action": {
+    "defaultMessage": "Visite",
+    "description": "Button label that starts a tour of the app's features"
+  },
+  "tour-collect-addActions-content": {
+    "defaultMessage": "Décidez des autres actions et du nom que vous leur donnerez. Vous avez besoin d'au moins 2 actions avec 3 échantillons de données pour entraîner le modèle. Vos échantillons de données ne sont stockés que sur votre ordinateur, ils ne sont envoyés à personne d'autre.",
+    "description": "Tour step description"
+  },
+  "tour-collect-addActions-title": {
+    "defaultMessage": "Ajouter plus d'actions",
+    "description": "Tour step title"
+  },
+  "tour-collect-afterFirst-content": {
+    "defaultMessage": "Pour entraîner le modèle d'apprentissage automatique, vous avez besoin d'au moins 3 échantillons de données pour 2 actions différentes.",
+    "description": "Tour step description"
+  },
+  "tour-collect-afterFirst-title": {
+    "defaultMessage": "Vous avez enregistré votre/vos premier(s) {recordingCount, plural, one {échantillon} other {échantillons}} !",
+    "description": "Tour step title. Uses ICU syntax for pluralisation: https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format."
+  },
+  "tour-collect-collectMore-explanation-content": {
+    "defaultMessage": "La collecte d'un plus grand nombre d'échantillons devrait permettre d'obtenir un meilleur modèle d'apprentissage automatique.",
+    "description": "Tour step description"
+  },
+  "tour-collect-collectMore-hasRecordings-content": {
+    "defaultMessage": "Enregistrez des échantillons de données pour vos actions.",
+    "description": "Tour step description"
+  },
+  "tour-collect-collectMore-noRecordings-content": {
+    "defaultMessage": "Enregistrez plus d'échantillons pour cette action.",
+    "description": "Tour step description"
+  },
+  "tour-collect-collectMore-title": {
+    "defaultMessage": "Collecter plus d'échantillons de données",
+    "description": "Tour step title"
+  },
+  "tour-collect-trainModel-content": {
+    "defaultMessage": "Lorsque vous avez collecté suffisamment d'échantillons de données, vous pouvez entraîner le modèle d'apprentissage automatique. Vous pouvez revenir plus tard pour supprimer ou ajouter des données et procéder à un nouvel entraînement afin de rendre le modèle plus fiable.",
+    "description": "Tour step description"
+  },
+  "tour-dataSamples-actions-common-content": {
+    "defaultMessage": "Une action est le type de mouvement que vous souhaitez que le modèle d'apprentissage automatique reconnaisse, par exemple « saluer » ou « applaudir ».",
+    "description": "Tour step content"
+  },
+  "tour-dataSamples-actions-noRecordings-content": {
+    "defaultMessage": "Décidez quelle sera votre première action, nommez-la puis commencez à enregistrer des échantillons de données.",
+    "description": "Tour step content"
+  },
+  "tour-dataSamples-connected-content": {
+    "defaultMessage": "Maintenant, vous pouvez commencer à collecter des échantillons de données pour entraîner un modèle d'apprentissage automatique (ML) pour reconnaître différents mouvements, ou actions.",
+    "description": "Tour step content"
+  },
+  "tour-dataSamples-connected-title": {
+    "defaultMessage": "Votre Calliope mini de collecte de données est connecté !",
+    "description": "Tour step title"
+  },
+  "tour-dataSamples-liveGraph-content": {
+    "defaultMessage": "Le graphique montre les données de mouvement de l'accéléromètre du Calliope mini. Déplacez votre Calliope mini de collecte de données et voyez comment le graphique change.",
+    "description": "Tour step content"
+  },
+  "tour-makecode-intro-content1": {
+    "defaultMessage": "Téléchargez le modèle et le code pour tester votre projet sur un Calliope mini. Vous pouvez également ajouter plus de blocs de code pour créer vos propres programmes en utilisant votre modèle.",
+    "description": "Tour step description"
+  },
+  "tour-makecode-intro-content2": {
+    "defaultMessage": "Besoin d'améliorer le modèle ML ? ",
+    "description": "Tour step description"
+  },
+  "tour-makecode-intro-content3": {
+    "defaultMessage": "Utilisez ce bouton Retour en haut à gauche.",
+    "description": "Tour step description"
+  },
+  "tour-makecode-intro-title": {
+    "defaultMessage": " MakeCode",
+    "description": "Tour step title"
+  },
+  "tour-trainModel-afterTrain-alreadyConnected-title": {
+    "defaultMessage": "Vous avez entraîné un modèle ML !",
+    "description": "Tour step title"
+  },
+  "tour-trainModel-afterTrain-content": {
+    "defaultMessage": "Testez maintenant votre modèle d'apprentissage automatique. Essayez chaque action en déplaçant votre Calliope mini de collecte de données. Le modèle estime-t-il correctement chaque action ?",
+    "description": "Tour step description"
+  },
+  "tour-trainModel-afterTrain-delayedUntilConnected-title": {
+    "defaultMessage": "Tester votre modèle ML",
+    "description": "Tour step title"
+  },
+  "tour-trainModel-certaintyRecognition-content": {
+    "defaultMessage": "Le graphique à barres indique dans quelle mesure le modèle est convaincu que vous effectuez chaque action. Déplacez le curseur pour ajuster le point de repère ou le seuil.",
+    "description": "Tour step description"
+  },
+  "tour-trainModel-certaintyRecognition-title": {
+    "defaultMessage": "Point de certitude et de reconnaissance",
+    "description": "Tour step title"
+  },
+  "tour-trainModel-editInMakeCode-content": {
+    "defaultMessage": "Ouvrez votre projet dans MakeCode pour télécharger le programme et votre modèle d'apprentissage automatique sur un Calliope mini. Vous pouvez ajouter plus de blocs pour créer vos propres programmes en utilisant votre modèle.",
+    "description": "Tour step description"
+  },
+  "tour-trainModel-estimatedAction-content": {
+    "defaultMessage": "L'action que le modèle estime que vous êtes en train d'effectuer est indiquée sous l'icône Calliope mini correspondant à cette action.",
+    "description": "Tour step description"
+  },
+  "tour-trainModel-makeCodeBlocks-content": {
+    "defaultMessage": "Ces blocs MakeCode montreront des icônes pour chaque action détectée lorsque vous transférez votre code et votre modèle sur un Calliope mini.",
+    "description": "Tour step description"
+  },
+  "tour-trainModel-makeCodeBlocks-title": {
+    "defaultMessage": "Blocs  MakeCode",
+    "description": "Tour step title"
+  },
+  "train-description": {
+    "defaultMessage": "Le programme informatique détecte des motifs ou des différences dans vos échantillons de données, et les utilise pour créer un modèle mathématique qui permet à {appNameFull} de reconnaître différentes actions lorsque vous déplacez votre Calliope mini.",
+    "description": "Explanation on training dialog"
+  },
+  "train-error-body": {
+    "defaultMessage": "L'entraînement n'a pas abouti à un modèle utile, ce qui est probablement dû aux données utilisées pour l'entraînement. Si les données des différentes actions sont trop similaires, cela peut engendrer des problèmes dans le processus d'entraînement.",
+    "description": "Training error dialog"
+  },
+  "train-error-header": {
+    "defaultMessage": "Échec de l'entraînement",
+    "description": "Training error dialog"
+  },
+  "train-error-todo": {
+    "defaultMessage": "Retournez à la page Ajouter des données et modifiez vos données.",
+    "description": "Training error dialog"
+  },
+  "train-header": {
+    "defaultMessage": "Entraînement d'un modèle",
+    "description": "Training dialog"
+  },
+  "train-model": {
+    "defaultMessage": "Entraîner le modèle",
+    "description": "Action to train a model"
+  },
+  "training-model": {
+    "defaultMessage": "Entraînement du modèle…",
+    "description": "Progress title"
+  },
+  "transfer-hex-alt": {
+    "defaultMessage": "animation du glissement d'un fichier hex depuis le dossier téléchargements vers le lecteur Calliope mini ou le périphérique listé dans l'explorateur de fichiers",
+    "description": "Alt text"
+  },
+  "transfer-hex-heading": {
+    "defaultMessage": "Transférer le fichier hex enregistré vers le Calliope mini",
+    "description": "Dialog shown when WebUSB fails"
+  },
+  "transfer-hex-manual-download": {
+    "defaultMessage": "Si le fichier n'a pas été téléchargé automatiquement alors <link>veuillez télécharger le fichier ici</link>.",
+    "description": "Dialog shown when WebUSB fails"
+  },
+  "transfer-hex-message": {
+    "defaultMessage": "Faites glisser le fichier hex de votre dossier Téléchargements vers le lecteur MICROBIT.",
+    "description": "Dialog shown when WebUSB fails"
+  },
+  "try-again-action": {
+    "defaultMessage": "Réessayer",
+    "description": "Button label"
+  },
+  "unknown": {
+    "defaultMessage": "inconnu",
+    "description": "Label for unknown ML event"
+  },
+  "unplug-radio-link-microbit-description": {
+    "defaultMessage": "Débranchez le Calliope mini de liaison radio de l'ordinateur. Vous devrez reconnecter le Calliope mini si vous voulez enregistrer plus d'échantillons de données.",
+    "description": "Unplug radio link Calliope mini dialog description"
+  },
+  "unplug-radio-link-microbit-label": {
+    "defaultMessage": "animation montrant le débranchement d'un câble USB sur le dessus d'un Calliope mini",
+    "description": "Unplug radio link Calliope mini dialog aria label"
+  },
+  "unplug-radio-link-microbit-title": {
+    "defaultMessage": "Débrancher le Calliope mini de liaison radio",
+    "description": "Unplug radio link Calliope mini dialog title"
+  },
+  "unsupported-device-explain": {
+    "defaultMessage": "Malheureusement, nous ne prenons en charge l'utilisation de Calliope mini V3 que lors de la connexion avec la radio Calliope mini. Vous avez connecté un <link>Calliope mini V1/V2/V3</link>.",
+    "description": "Unsupported device dialog"
+  },
+  "unsupported-device-header": {
+    "defaultMessage": "les connexions radio Calliope mini ne prennent pas en charge le Calliope mini V1/V2/V3",
+    "description": "Unsupported device dialog"
+  },
+  "unsupported-device-with-bluetooth": {
+    "defaultMessage": "Veuillez utiliser Web Bluetooth pour vous connecter à votre Calliope mini V1/V2/V3.",
+    "description": "Unsupported device dialog"
+  },
+  "unsupported-device-without-bluetooth": {
+    "defaultMessage": "Vous pouvez vous connecter au Calliope mini V1/V2/V3 en utilisant Web Bluetooth, mais ce navigateur ou appareil n'a pas activé le Bluetooth. <link>Comment activer le Bluetooth</link>.",
+    "description": "Unsupported device dialog"
+  },
+  "user-guide": {
+    "defaultMessage": "Guide de l'utilisateur",
+    "description": "Used for link to user guide page on calliope.cc"
+  },
+  "webusb-retry-no-select": {
+    "defaultMessage": "Vous n'avez pas sélectionné de Calliope mini. Voulez-vous réessayer ?",
+    "description": "Shown if the user fails to choose a Calliope mini"
+  },
+  "webusb-retry-replug1": {
+    "defaultMessage": "Une erreur WebUSB s'est produite.",
+    "description": "WebUSB error dialog"
+  },
+  "webusb-retry-replug2": {
+    "defaultMessage": "Veuillez :",
+    "description": "WebUSB error dialog"
+  },
+  "webusb-retry-replug3": {
+    "defaultMessage": "vérifier que ce Calliope mini n'a pas de coupleur de piles connecté",
+    "description": "WebUSB error dialog"
+  },
+  "webusb-retry-replug4": {
+    "defaultMessage": "débrancher et rebrancher le câble USB",
+    "description": "WebUSB error dialog"
+  }
+}

@@ -1,0 +1,62 @@
+<!--
+  (c) 2023, Center for Computational Thinking and Design at Aarhus University and contributors
+
+  SPDX-License-Identifier: MIT
+ -->
+<!DOCTYPE html>
+<html lang="en" style="height: 100%">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0"
+    />
+    <title><%= appNameFull %></title>
+    <meta property="og:title" content="<%= appNameFull %>" />
+    <link rel="canonical" href="%VITE_FULL_URL%" />
+    <meta property="og:url" content="%VITE_FULL_URL%" />
+    <% if (ogDescription) { %>
+    <meta property="og:description" content="<%= ogDescription %>" />
+    <% } %>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@microbit_edu" />
+    <% if (metaDescription) { %>
+    <meta name="description" content="<%= metaDescription %>" />
+    <% } %>
+    <meta property="og:image" content="%VITE_FULL_URL%social.png" />
+    <link rel="shortcut icon" href="%VITE_FULL_URL%imgs/favicon.ico" />
+    <script
+      src="https://shared-assets.microbit.org/common/v2/common.js"
+      async
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://shared-assets.microbit.org/common/v2/main.css"
+    />
+    <script>
+      // GA config itself is via the common assets config depending on consent.
+      window.dataLayer = window.dataLayer || [];
+      window.gtag =
+        window.gtag ||
+        function () {
+          window.dataLayer.push(arguments);
+        };
+    </script>
+    <script type="text/javascript" id="crowdin-jipt-config">
+      (function () {
+        function escape() {
+          window.location.href = "%VITE_FULL_URL%";
+        }
+        window._jipt = [
+          ["project", "microbitorg"],
+          ["escape", escape],
+        ];
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </head>
+
+  <body style="overscroll-behavior-y: none; height: 100%">
+    <div id="root" style="overscroll-behavior-y: none; height: 100%"></div>
+  </body>
+</html>
