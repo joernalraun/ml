@@ -1,22 +1,21 @@
 # ml-trainer
 
-Train a machine learning model on movement data from the micro:bit's
-accelerometer. Run it on your BBC micro:bit, building your own progam that uses
-the machine learning model in Microsoft MakeCode.
+Train a machine learning model on movement data from the Calliope mini
+accelerometer. Run it on your Calliope mini, building your own progam that uses
+the machine learning model in MakeCode.
 
-Try it at https://createai.microbit.org
+Try it at https://ml-machine.calliope.cc
 
 ## History
 
-This repository is derived from [ML-Machine](https://ml-machine.org)
-([GitHub](https://github.com/microbit-foundation/cctd-ml-machine.)), a free and
+This repository is derived from [ML-Machine](https://ml-machine.org), a free and
 open-source interactive machine-learning platform from the [Center for
 Computational Thinking and Design at Aarhus University](https://cctd.au.dk/).
 
-Significant changes have been made to align with the tech stack of other
+This has than been changed to align with the tech stack of other
 Micro:bit Educational Foundation applications, add and remove features, and
-revise the user experience for some features also in ML-Machine. We encourage
-you to review both projects and see which best fits your needs.
+revise the user experience for some features also in ML-Machine.
+The original version and this version have than been updated with some more add ons and removals and the option to work with the Calliope mini. We encourage you to review all projects and see which best fits your needs.
 
 ## Building and running the app
 
@@ -50,9 +49,8 @@ It correctly bundles React in production mode and optimizes the build for the be
 
 ## Deployments
 
-Most users should use the supported Foundation deployment at https://createai.microbit.org/
+Most users should use the supported deployment at https://ml-machine.calliope.cc
 
-The editor is deployed by [GitHub actions](https://github.com/microbit-foundation/ml-trainer/actions).
 
 ## License
 
